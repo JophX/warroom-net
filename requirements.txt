@@ -1,0 +1,10 @@
+numpy
+pillow
+mss
+dxcam
+comtypes
+winsdk
+rapidocr-onnxruntime
+pynput
+edge-tts
+pystray

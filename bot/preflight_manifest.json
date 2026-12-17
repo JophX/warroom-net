@@ -1,0 +1,569 @@
+{
+ "base": {
+  "!HotkeysLeikeze.big": [
+   283650,
+   "040b72ceb895fda77c62f74ee02a679c"
+  ],
+  "English.big": [
+   2774948,
+   "a12512c67dac5bcc81a2be26461001b5"
+  ],
+  "INI.big": [
+   7607479,
+   "ecdd6e48060398b207f70a6d40917e97"
+  ],
+  "Patch.big": [
+   1462590,
+   "7ab5492ae04a8657feb4ec83aae80280"
+  ],
+  "Terrain.big": [
+   48342856,
+   "9fa5a8c692d6122a20032f3a59a70d2c"
+  ],
+  "Textures.big": [
+   333031108,
+   "90a934df85a1d628fc79f440068ce0d5"
+  ],
+  "W3D.big": [
+   184549391,
+   "3e1ddef647cf5b590d2290f797401b15"
+  ],
+  "Window.big": [
+   7962700,
+   "6681234d7a863f5f2841efe1b0e3b773"
+  ],
+  "gensec.big": [
+   787464,
+   "ac9e5838f587d75f40b0c064cceeef05"
+  ]
+ },
+ "engine": {
+  "allowed": {
+   "md5": "7890b236a5a10e8e73bcd1c91cd80eab",
+   "name": "WarRoomTrainer_e1u.exe",
+   "size": 8567808
+  },
+  "allowed_btn": {
+   "md5": "13eb14463851743286f210cf9246b355",
+   "name": "WarRoomTrainer_e1x.exe",
+   "size": 8587776
+  },
+  "extraction_only": {
+   "md5": "d2ae3d14f109e4c8a844d0696fe817b6",
+   "name": "WarRoomTrainer_e1v.exe",
+   "size": 8568320
+  }
+ },
+ "files": {
+  "!hotkeysleikezeindicatorszh.big": [
+   38460754,
+   "639dbe515ffdfac03b159f7023646579"
+  ],
+  "!hotkeysleikezezh.big": [
+   937079,
+   "231b9f608bf22f4e0a87dc3a000d1c51"
+  ],
+  "340_controlbarpro1440zh.big": [
+   50536,
+   "ad5b7d62f9f35078e02f3cf5e62b3e63"
+  ],
+  "340_controlbarprozh.big": [
+   25729383,
+   "9e2e54dc735f9484435a18ed850dddb5"
+  ],
+  "audioenglishzh.big": [
+   58326522,
+   "5e6d3b22c4dc45b421417feb21a89427"
+  ],
+  "audiozh.big": [
+   23965542,
+   "03edcec3e410dd2e6bfb99f92087ad39"
+  ],
+  "binkw32.dll": [
+   358963,
+   "e58a20c9e7b342d5ca1f5ba75f1d1108"
+  ],
+  "customcontentmaps.big": [
+   4967490,
+   "1f6cb162c5ad145b2693f081f08c50dd"
+  ],
+  "data/cursors/sccattack.ani": [
+   6398,
+   "6d899deaefe2228081f28073a9485ade"
+  ],
+  "data/cursors/sccattack_s.ani": [
+   1666,
+   "548a3180cc4fadcdf669ea455e6e1921"
+  ],
+  "data/cursors/sccattmov.ani": [
+   5644,
+   "f06b765c53fda761aebe4f8b4045cd08"
+  ],
+  "data/cursors/sccattmov_s.ani": [
+   1670,
+   "3bd9ee4b858660bbf45fa393dc1c04c5"
+  ],
+  "data/cursors/scccashhack.ani": [
+   7896,
+   "19efb6c96fb3b30adfcf6d8ad6fa7981"
+  ],
+  "data/cursors/sccenter.ani": [
+   2440,
+   "20f9bc7c814947b4cec1349c4bb8bfb7"
+  ],
+  "data/cursors/sccenter_s.ani": [
+   2446,
+   "f48af1584768ade129a8a6c4f049b452"
+  ],
+  "data/cursors/sccexit.ani": [
+   2436,
+   "acf7171dfbe1f72d64c9c08a6a190469"
+  ],
+  "data/cursors/sccfriendly.ani": [
+   6344,
+   "9f7a4f16f5cafbf36e865285ec360638"
+  ],
+  "data/cursors/sccfriendly_s.ani": [
+   6358,
+   "5578eda24455b8416ac223d29b4ce475"
+  ],
+  "data/cursors/sccguard.ani": [
+   1616,
+   "1b24328b2926ca7bede732be68b4a4c1"
+  ],
+  "data/cursors/sccheal.ani": [
+   2478,
+   "d12a7573375158375a33131339598d51"
+  ],
+  "data/cursors/scchostile.ani": [
+   3270,
+   "bf03d453be48a42b218c084cbe19e578"
+  ],
+  "data/cursors/scchostile2.ani": [
+   8634,
+   "f46b0d70e7c29ddb6b24a14dc053fb95"
+  ],
+  "data/cursors/scchostile3.ani": [
+   25792,
+   "92918392b8969da0d4562b5636df397c"
+  ],
+  "data/cursors/scchostile_s.ani": [
+   1674,
+   "aa715bed9e28d9dd5a13a56b8fec2e90"
+  ],
+  "data/cursors/sccknifeattack.ani": [
+   3966,
+   "eb68b3991a575c6ee2247c66b9ff01da"
+  ],
+  "data/cursors/sccmove.ani": [
+   5638,
+   "728cd67cd5a9c8c133f4a05d0a7424ea"
+  ],
+  "data/cursors/sccmove_s.ani": [
+   1664,
+   "3b33efc0b64e1b35f07afb8e098d5cf8"
+  ],
+  "data/cursors/sccnoaction.ani": [
+   886,
+   "cc4e179474a670631835d81725830882"
+  ],
+  "data/cursors/sccnoaction_s.ani": [
+   892,
+   "d9612607ce26ba18da3c98187ba8f60a"
+  ],
+  "data/cursors/sccnobomb.ani": [
+   886,
+   "48237559686d7aaf721d2cb5109efa67"
+  ],
+  "data/cursors/sccnoentry.ani": [
+   1676,
+   "bf2c1b618dff02c56bed38e7c69b19ba"
+  ],
+  "data/cursors/sccnoentry_s.ani": [
+   1682,
+   "121ffb04e7785ef03dba6de7930d5899"
+  ],
+  "data/cursors/sccnoknife.ani": [
+   886,
+   "973eebf5e3893f3e1ce04ebab5f2b5eb"
+  ],
+  "data/cursors/sccoutrange.ani": [
+   16460,
+   "f18891ca6f6be7f2bc8feeeda196ac80"
+  ],
+  "data/cursors/sccplace.ani": [
+   1680,
+   "dc039f3410c790f3666ac7dc611ef801"
+  ],
+  "data/cursors/sccplacebeacon.ani": [
+   7078,
+   "82c144ddda013cf670954944a79b2196"
+  ],
+  "data/cursors/sccpointer.ani": [
+   884,
+   "54199240e4efefa204418c6c973221b2"
+  ],
+  "data/cursors/sccrallypnt.ani": [
+   4064,
+   "cec0a2074598b34bebe51d14f7783d31"
+  ],
+  "data/cursors/sccrallypnt_s.ani": [
+   1668,
+   "1b3d007599e9307b758c28748321c10b"
+  ],
+  "data/cursors/sccremotechg.ani": [
+   9412,
+   "f8a2450fc0f82f28f584af001dbfbc30"
+  ],
+  "data/cursors/sccrepair.ani": [
+   5640,
+   "a7a77357ec53203c1af9164acf6abff7"
+  ],
+  "data/cursors/sccresumec.ani": [
+   17970,
+   "a5941a513b20dc2165e7ed9fd2cfdf12"
+  ],
+  "data/cursors/sccscroll0.ani": [
+   888,
+   "69a1fbc2773ec932f6a5a7fb37f7f12f"
+  ],
+  "data/cursors/sccscroll1.ani": [
+   888,
+   "6aacbae0874a6c9aa335e35947a8ebd0"
+  ],
+  "data/cursors/sccscroll2.ani": [
+   888,
+   "43f6019d566d0aa8759a42d0a5bec5cd"
+  ],
+  "data/cursors/sccscroll3.ani": [
+   888,
+   "6f2e50e14ff2776eae76d961a4a5bfc7"
+  ],
+  "data/cursors/sccscroll4.ani": [
+   888,
+   "a169748d79da826c10d7e5149c7fd41e"
+  ],
+  "data/cursors/sccscroll5.ani": [
+   888,
+   "f17a6fc61a7b944bf5eed66d8242d5ca"
+  ],
+  "data/cursors/sccscroll6.ani": [
+   888,
+   "33618b4ed32fcec63df6fea44b98bac8"
+  ],
+  "data/cursors/sccscroll7.ani": [
+   888,
+   "eaae99658bb1a5d14ea89ae89aaf32e0"
+  ],
+  "data/cursors/sccsdiuplink.ani": [
+   16460,
+   "1443e1a4d8c5665e6a88288e1b03e7b0"
+  ],
+  "data/cursors/sccselect.ani": [
+   6388,
+   "21d58f3402a7f33ca5422fc865d2d602"
+  ],
+  "data/cursors/sccsell.ani": [
+   1672,
+   "21f1c178ab89de9b364cc8709ad0dce8"
+  ],
+  "data/cursors/sccsniper.ani": [
+   15636,
+   "29c81451b838097f4baed9b00c3f2873"
+  ],
+  "data/cursors/sccspydrone.ani": [
+   1632,
+   "b30aaf4f9ef73831165b1e280050da14"
+  ],
+  "data/cursors/sccstop.ani": [
+   882,
+   "28eb1d384c4ff53a0b44352fd62455b3"
+  ],
+  "data/cursors/scctimedchg.ani": [
+   8634,
+   "c84d13defbb211c95a8015cfc743320c"
+  ],
+  "data/cursors/scctntattack.ani": [
+   4744,
+   "23569a40a3dbe637a6fdd839d25f58ec"
+  ],
+  "data/cursors/sccwaypoint.ani": [
+   1676,
+   "c76b8d01c707588e02aea0c9ae052c54"
+  ],
+  "data/cursors/sccwaypoint_s.ani": [
+   1682,
+   "b7566c5d6d3bc8e604f6c07b9dedf4ff"
+  ],
+  "data/scripts/multiplayerscripts.scb": [
+   10381,
+   "2938ee364c4fc60f608d223046ae20f6"
+  ],
+  "data/scripts/scripts.ini": [
+   68743,
+   "e37952e22da90832511f99dbcea732f5"
+  ],
+  "data/scripts/skirmishscripts.scb": [
+   2272629,
+   "0635cfc535efd6f0a09495326bf5d8e5"
+  ],
+  "data/waterplane/caust00.tga": [
+   16428,
+   "9f2d9b6133b6e4d78b409ca8303cab85"
+  ],
+  "data/waterplane/caust01.tga": [
+   16428,
+   "5b257180aef56e05b007be93eb64e527"
+  ],
+  "data/waterplane/caust02.tga": [
+   16428,
+   "6802068b10f1f8ac64646d54124b7e96"
+  ],
+  "data/waterplane/caust03.tga": [
+   16428,
+   "af760ffba0eff9fe49ace5e8e82de122"
+  ],
+  "data/waterplane/caust04.tga": [
+   16428,
+   "3068c2e091b0c52c93b0d83d18b04ea3"
+  ],
+  "data/waterplane/caust05.tga": [
+   16428,
+   "4e6a03367c3282c939f1002f826c6549"
+  ],
+  "data/waterplane/caust06.tga": [
+   16428,
+   "daefb72301f19803058795c9d4eeb833"
+  ],
+  "data/waterplane/caust07.tga": [
+   16428,
+   "8b8ccacbcdf9cdef9481cd9428760c44"
+  ],
+  "data/waterplane/caust08.tga": [
+   16428,
+   "0def5b045f0e0ddabf002d68efb8d347"
+  ],
+  "data/waterplane/caust09.tga": [
+   16428,
+   "f89c4c80fb4d69d23c0755787d18f12b"
+  ],
+  "data/waterplane/caust10.tga": [
+   16428,
+   "44baf98408c4f629a79495ca88669bec"
+  ],
+  "data/waterplane/caust11.tga": [
+   16428,
+   "db0ad392bd51d1fe89ee050e7e9a430b"
+  ],
+  "data/waterplane/caust12.tga": [
+   16428,
+   "0416996a4b5ba4c7a60f0456cf1c5a76"
+  ],
+  "data/waterplane/caust13.tga": [
+   16428,
+   "9016d60dfcd7fa826edd07464a1cc1cb"
+  ],
+  "data/waterplane/caust14.tga": [
+   16428,
+   "deb81cd26d0d67043fd6338c691338f3"
+  ],
+  "data/waterplane/caust15.tga": [
+   16428,
+   "d10b07457cc172d05b8508b427e24187"
+  ],
+  "data/waterplane/caust16.tga": [
+   16428,
+   "d75dfff45be2c47b5f3c115f9d78bfe2"
+  ],
+  "data/waterplane/caust17.tga": [
+   16428,
+   "bc83a41cb453dfe12d378ecb8c799d49"
+  ],
+  "data/waterplane/caust18.tga": [
+   16428,
+   "040c0932fd2705ea0a37e360c57b1cec"
+  ],
+  "data/waterplane/caust19.tga": [
+   16428,
+   "85e1680cea2bb20578e4f1aa19dfa67e"
+  ],
+  "data/waterplane/caust20.tga": [
+   16428,
+   "d5ac8f99b83fc92ba4e2f356c6816c21"
+  ],
+  "data/waterplane/caust21.tga": [
+   16428,
+   "ab1231ec264d2b93cfca0cadc52554f4"
+  ],
+  "data/waterplane/caust22.tga": [
+   16428,
+   "f349cba69868d4da452fa37ec21f860e"
+  ],
+  "data/waterplane/caust23.tga": [
+   16428,
+   "79cb087169f45f2d2b121762b0175b5e"
+  ],
+  "data/waterplane/caust24.tga": [
+   16428,
+   "64e7f0a3fafb344ff8772d2b47aabdb2"
+  ],
+  "data/waterplane/caust25.tga": [
+   16428,
+   "255ca010b8657f14c85bc72028472bf6"
+  ],
+  "data/waterplane/caust26.tga": [
+   16428,
+   "e79bc7f009b31a48137b5e59fb704ffd"
+  ],
+  "data/waterplane/caust27.tga": [
+   16428,
+   "4f7c2763c2f1b4ea4ef99c2bf6496404"
+  ],
+  "data/waterplane/caust28.tga": [
+   16428,
+   "9f399179b32616aebff3a1638973de15"
+  ],
+  "data/waterplane/caust29.tga": [
+   16428,
+   "cc2998d2d0044e1762d794ed38930cc2"
+  ],
+  "data/waterplane/caust30.tga": [
+   16428,
+   "88da7064ccdee97387ee50c6c678ce7b"
+  ],
+  "data/waterplane/caust31.tga": [
+   16428,
+   "418b9f65207e4d7321c5e87f98f3084d"
+  ],
+  "discord-rpc.dll": [
+   307720,
+   "b6fd682381b825d2ceba5995c296dde3"
+  ],
+  "englishzh.big": [
+   80472928,
+   "b88cc553608289160da1cc7af4829a82"
+  ],
+  "eossdk-win32-shipping.dll": [
+   14937040,
+   "6628f13d2390ee81e23da1d484d80c20"
+  ],
+  "genseczh.big": [
+   787464,
+   "c375e701ef869d86e936f01df365c49f"
+  ],
+  "icu.dll": [
+   2088840,
+   "0dfc93010be2676a7889695695b9938d"
+  ],
+  "inizh.big": [
+   18764687,
+   "aeec332104db082612d162ec41913986"
+  ],
+  "mapszh.big": [
+   39749312,
+   "ba7e68e1c67416fa651f74a3f099245a"
+  ],
+  "mss32.dll": [
+   349696,
+   "6400e224b8b44ece59a992e6d8233719"
+  ],
+  "msvcp140.dll": [
+   618944,
+   "00b198a5963b78f3741a47d3a0a3b1eb"
+  ],
+  "msvcp140_atomic_wait.dll": [
+   57272,
+   "6a7ab6397f6f2da8a41b1c21135a6628"
+  ],
+  "music.big": [
+   786724,
+   "54d9b5b40a97e9770670ec5a9e0cafad"
+  ],
+  "musiczh.big": [
+   34741916,
+   "17c178f302bba43ca5c66efa7e14efab"
+  ],
+  "p2xdll.dll": [
+   519168,
+   "f8e5e9d283c5f7ca528777ddbb5d6e48"
+  ],
+  "patchw32.dll": [
+   185344,
+   "6ec517e866e476401755281837295579"
+  ],
+  "patchzh.big": [
+   118822,
+   "c190bbaa94d8f940259b6bdc9d611deb"
+  ],
+  "shaderszh.big": [
+   996,
+   "299c959957eac0d8348ad96479ea00c8"
+  ],
+  "speechenglishzh.big": [
+   254275694,
+   "42dece807234bacad9c58328e37af0ce"
+  ],
+  "speechzh.big": [
+   6174552,
+   "f01b53214e75950749c1e1e0d1dfa105"
+  ],
+  "terrainzh.big": [
+   8660432,
+   "cd7d1e946232307d7b1c089e3af8708e"
+  ],
+  "textureszh.big": [
+   222753036,
+   "8be93eafc51909aec552827000a940f1"
+  ],
+  "ucrtbase.dll": [
+   1128632,
+   "359a14ce507a0d0ada72127ae5e7d439"
+  ],
+  "userdata/generalsonlinegamedata/500_900_communitypatch_coreini.big": [
+   12828460,
+   "037de7b3b22cd2236205cb09c48301bd"
+  ],
+  "userdata/options.ini": [
+   47,
+   "0e3395d8a90600527e32a341c98d1172"
+  ],
+  "vcruntime140.dll": [
+   123328,
+   "d1db57f77b5ace5876b20608312f0f4e"
+  ],
+  "w3denglishzh.big": [
+   2696872,
+   "31d49330fb96abd8efadb7f713c8e238"
+  ],
+  "w3dzh.big": [
+   189741064,
+   "39a344cef260aeb608c49b0739bfafd4"
+  ],
+  "windowzh.big": [
+   8493520,
+   "f794622ece47cd4bdbef2e97f6dbfe3c"
+  ],
+  "xaudio2_9redist.dll": [
+   735616,
+   "ef2adf9a01fda3ef82f572f85c6a51ae"
+  ]
+ },
+ "host_only": [
+  "icu.dll",
+  "msvcp140.dll",
+  "msvcp140_atomic_wait.dll",
+  "ucrtbase.dll",
+  "userdata/options.ini",
+  "vcruntime140.dll"
+ ],
+ "install_path": "Z:\\\\scratch\\\\user\\\\GeneralsBase\\\\",
+ "made": "2026-11-03 13:14:55",
+ "source": "C:/WarRoomBot/Trainer + C:/Program Files (x86)/Command and Conquer - Generals/Command and Conquer Generals (seed C:/Users/you/WarRoom/joint_gpu/remote10/preflight_manifest.json)",
+ "templates_rows": 2117,
+ "vocab": {
+  "powers.json": "f62e67ae0e8fec1af520b6515b371fb6",
+  "sciences.json": "66341f2055e4e916b787da1342c22d40",
+  "templates.json": "b1cd566e02ac40330504e753d3059054",
+  "upgrades.json": "4a6c6a31e4aa2d1519c00aa662fe6ae9"
+ }
+}

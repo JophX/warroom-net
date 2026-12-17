@@ -1,0 +1,64 @@
+{
+ "conservative_factor": 1.2,
+ "source": "PRO_PUSH_STATS.md",
+ "push_t_s": [
+  204,
+  367,
+  601
+ ],
+ "min_units": [
+  12,
+  16,
+  18
+ ],
+ "min_value": [
+  3810,
+  5716,
+  7802
+ ],
+ "gap_s": 164,
+ "rebuild_s": 88,
+ "duration_s": 77,
+ "hurt_frac": 0.7,
+ "bank_caps": [
+  [
+   120,
+   950
+  ],
+  [
+   240,
+   2915
+  ],
+  [
+   600,
+   5233
+  ]
+ ],
+ "spend_templates": [
+  "AmericaTankCrusader",
+  "AmericaInfantryRanger"
+ ],
+ "bank_cap": {
+  "early_2_4min": 950,
+  "mid_4_10min": 2915,
+  "late_4_10min_p99": 5233
+ },
+ "pro": {
+  "push_t_s": [
+   170,
+   306,
+   501
+  ],
+  "min_units": [
+   10,
+   13,
+   15
+  ],
+  "min_value": [
+   3175,
+   4763,
+   6501
+  ],
+  "gap_s": 137
+ }
+}

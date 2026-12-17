@@ -1,0 +1,74 @@
+{
+ "default_W": 480,
+ "default_p": "0.005",
+ "fit_sources": [
+  "a23E",
+  "b22E",
+  "b_it24E",
+  "kl_a22E",
+  "kl_b21E"
+ ],
+ "note": "weights: logistic regression on the dump-derived window sums of the fit set; theta: from the lowest window score each fit won game ever had, measured with bot/hopeless.py on the stored observations (online), midway between the k-th and (k+1)-th lowest, k = floor(p x won games); theta_offline: the same on the replay dumps, no margin",
+ "windows": {
+  "180": {
+   "weights": {
+    "spent": 0.63,
+    "created": 0.522,
+    "dealt": 0.613,
+    "killed": 0.275
+   },
+   "theta": {
+    "0.005": -0.211,
+    "0.01": 0.211,
+    "0.02": 1.038,
+    "0.05": 1.8425
+   },
+   "theta_offline": {
+    "0.005": 0.0,
+    "0.01": 0.43772063624488944,
+    "0.02": 1.12845518822074,
+    "0.05": 2.5182088788428967
+   }
+  },
+  "300": {
+   "weights": {
+    "spent": 0.695,
+    "created": 0.674,
+    "dealt": 0.683,
+    "killed": 0.25
+   },
+   "theta": {
+    "0.005": -0.30800000000000005,
+    "0.01": 1.284,
+    "0.02": 3.7925,
+    "0.05": 4.851
+   },
+   "theta_offline": {
+    "0.005": 0.47375089748450033,
+    "0.01": 2.789035018223117,
+    "0.02": 3.8816163640715873,
+    "0.05": 5.5826831289131995
+   }
+  },
+  "480": {
+   "weights": {
+    "spent": 1.141,
+    "created": 0.569,
+    "dealt": 0.966,
+    "killed": 0.057
+   },
+   "theta": {
+    "0.005": 3.9620000000000006,
+    "0.01": 4.524,
+    "0.02": 6.568,
+    "0.05": 8.527000000000001
+   },
+   "theta_offline": {
+    "0.005": 4.262107669768817,
+    "0.01": 4.86077670230122,
+    "0.02": 7.976294230081226,
+    "0.05": 8.796594241945893
+   }
+  }
+ }
+}

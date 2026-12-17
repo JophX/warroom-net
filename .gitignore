@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.pt
+*.pth
+*.npz
+*.rep
+*.wrp
+*.seg
+!tests/fixtures/**/*.seg
+data/
+runs/
+watch/
+gate/
+*.log
+docs/WORK_LOG*

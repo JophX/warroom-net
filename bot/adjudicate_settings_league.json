@@ -1,0 +1,11 @@
+{
+ "p_lo": 0.05,
+ "t_min": 300,
+ "W": 180,
+ "win_p_hi": 0.98,
+ "win_t_min": 300,
+ "win_W": 240,
+ "stalemate_min": 10,
+ "stalemate_hard_min": 15,
+ "income_tol": 0.25
+}
